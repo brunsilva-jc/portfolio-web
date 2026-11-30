@@ -8,6 +8,7 @@ export type Project = {
   name: string;
   repo: string;
   featured: boolean;
+  demo: boolean;
   stack: string[];
   proves: string[];
   description: Bilingual;

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import type { Profile, Project } from "@/lib/profile";
@@ -107,9 +108,16 @@ export function SkillExplorer({ lang, groups, projects }: Props) {
                     </li>
                   ))}
                 </ul>
-                <a href={p.repo} target="_blank" rel="noreferrer" className="text-sm font-medium text-accent hover:underline">
-                  {t.projects.repo} →
-                </a>
+                <div className="flex flex-wrap gap-x-5 gap-y-1">
+                  <a href={p.repo} target="_blank" rel="noreferrer" className="text-sm font-medium text-accent hover:underline">
+                    {t.projects.repo} →
+                  </a>
+                  {p.demo && (
+                    <Link href={`/${lang}/demo`} className="text-sm font-medium text-accent hover:underline">
+                      {t.demo.cardLink} →
+                    </Link>
+                  )}
+                </div>
               </li>
             ))}
           </ul>

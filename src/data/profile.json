@@ -211,6 +211,7 @@
       "name": "Document Intelligence Miner",
       "repo": "https://github.com/brunsilva-jc/document-intelligence-miner",
       "featured": true,
+      "demo": true,
       "stack": [
         "Python",
         "FastAPI",
@@ -243,6 +244,7 @@
       "name": "Enterprise OCI Backup Automation",
       "repo": "https://github.com/brunsilva-jc/Automate-OCI-backups",
       "featured": true,
+      "demo": false,
       "stack": [
         "Bash",
         "OCI Object Storage"
@@ -262,6 +264,7 @@
       "name": "Microservices E-commerce Platform",
       "repo": "https://github.com/brunsilva-jc/microservices-ecommerce",
       "featured": true,
+      "demo": false,
       "stack": [
         "TypeScript",
         "Koa",
@@ -291,6 +294,7 @@
       "name": "FastAPI User Management",
       "repo": "https://github.com/brunsilva-jc/fastapi-user-management",
       "featured": true,
+      "demo": false,
       "stack": [
         "Python",
         "FastAPI",
@@ -315,6 +319,7 @@
       "name": "Stock Data API",
       "repo": "https://github.com/brunsilva-jc/stock-data",
       "featured": false,
+      "demo": false,
       "stack": [
         "Python",
         "FastAPI",

@@ -24,6 +24,9 @@ export function Header({ lang, path = "" }: { lang: Locale; path?: string }) {
           <Link href={`/${lang}/cv`} className="hover:text-fg">
             {t.nav.cv}
           </Link>
+          <Link href={`/${lang}/demo`} className="hover:text-fg">
+            {t.demo.nav}
+          </Link>
         </div>
         <Link
           href={`/${otherLocale(lang)}${path}`}
