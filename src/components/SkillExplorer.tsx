@@ -112,6 +112,11 @@ export function SkillExplorer({ lang, groups, projects }: Props) {
                   <a href={p.repo} target="_blank" rel="noreferrer" className="text-sm font-medium text-accent hover:underline">
                     {t.projects.repo} →
                   </a>
+                  {p.demoUrl && (
+                    <a href={p.demoUrl} target="_blank" rel="noreferrer" className="text-sm font-medium text-accent hover:underline">
+                      {t.projects.live} ↗
+                    </a>
+                  )}
                   {p.demo && (
                     <Link href={`/${lang}/demo`} className="text-sm font-medium text-accent hover:underline">
                       {t.demo.cardLink} →

@@ -64,6 +64,7 @@
         "Java",
         "Spring Boot",
         "REST APIs",
+        "Kafka",
         "DDD",
         "Microservices",
         "Distributed Systems"
@@ -119,10 +120,12 @@
     {
       "key": "seguranca_observabilidade",
       "label": {
-        "pt": "Segurança",
-        "en": "Security"
+        "pt": "Observabilidade e segurança",
+        "en": "Observability & security"
       },
       "items": [
+        "Prometheus",
+        "Grafana",
         "System Hardening",
         "IAM",
         "WAF"
@@ -212,6 +215,7 @@
       "repo": "https://github.com/brunsilva-jc/document-intelligence-miner",
       "featured": true,
       "demo": true,
+      "demoUrl": null,
       "stack": [
         "Python",
         "FastAPI",
@@ -240,11 +244,44 @@
       }
     },
     {
+      "slug": "payment-events-pipeline",
+      "name": "Payment Events Pipeline",
+      "repo": "https://github.com/brunsilva-jc/payment-events-pipeline",
+      "featured": true,
+      "demo": false,
+      "demoUrl": "https://pipeline.169-58-204-164.sslip.io/d/payments-pipeline/payment-events-pipeline",
+      "stack": [
+        "Python",
+        "Kafka",
+        "PostgreSQL",
+        "Prometheus",
+        "Grafana",
+        "Docker"
+      ],
+      "proves": [
+        "Python",
+        "Kafka",
+        "PostgreSQL",
+        "Distributed Systems",
+        "Prometheus",
+        "Grafana",
+        "Docker",
+        "CI/CD",
+        "GitHub Actions",
+        "Linux"
+      ],
+      "description": {
+        "pt": "Consumidor Kafka de eventos de pagamento rodando 24 h em produção, com painel Grafana público: entrega at-least-once com escrita idempotente, DLQ com replay, rebalance cooperativo, métricas Prometheus, ADRs e runbook.",
+        "en": "Kafka consumer for payment events running 24/7 in production with a public Grafana dashboard: at-least-once delivery with idempotent writes, replayable DLQ, cooperative rebalancing, Prometheus metrics, ADRs and a runbook."
+      }
+    },
+    {
       "slug": "enterprise-oci-backup-automation",
       "name": "Enterprise OCI Backup Automation",
       "repo": "https://github.com/brunsilva-jc/Automate-OCI-backups",
       "featured": true,
       "demo": false,
+      "demoUrl": null,
       "stack": [
         "Bash",
         "OCI Object Storage"
@@ -265,6 +302,7 @@
       "repo": "https://github.com/brunsilva-jc/microservices-ecommerce",
       "featured": true,
       "demo": false,
+      "demoUrl": null,
       "stack": [
         "TypeScript",
         "Koa",
@@ -295,6 +333,7 @@
       "repo": "https://github.com/brunsilva-jc/fastapi-user-management",
       "featured": true,
       "demo": false,
+      "demoUrl": null,
       "stack": [
         "Python",
         "FastAPI",
@@ -320,6 +359,7 @@
       "repo": "https://github.com/brunsilva-jc/stock-data",
       "featured": false,
       "demo": false,
+      "demoUrl": null,
       "stack": [
         "Python",
         "FastAPI",
@@ -401,8 +441,8 @@
       ],
       "projects": [
         "document-intelligence-miner",
+        "payment-events-pipeline",
         "fastapi-user-management",
-        "stock-data-api",
         "enterprise-oci-backup-automation"
       ]
     },
@@ -463,9 +503,9 @@
         "Database Migrations"
       ],
       "projects": [
+        "payment-events-pipeline",
         "document-intelligence-miner",
-        "microservices-e-commerce-platform",
-        "enterprise-oci-backup-automation"
+        "microservices-e-commerce-platform"
       ]
     },
     {
