@@ -114,6 +114,18 @@ export function CvDocument({ lang, variant }: { lang: Locale; variant?: CvVarian
               </p>
             ))}
           </CvSection>
+          {profile.certifications.length > 0 && (
+            <CvSection title={t.certifications}>
+              {profile.certifications.map((c) => (
+                <p key={c.url} className="mb-1">
+                  <a href={c.url} target="_blank" rel="noreferrer" className="font-medium hover:underline">
+                    {c.name}
+                  </a>{" "}
+                  <span className="text-muted">· {c.date.slice(0, 4)}</span>
+                </p>
+              ))}
+            </CvSection>
+          )}
         </div>
       </main>
     </>
