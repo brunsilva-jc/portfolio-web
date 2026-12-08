@@ -152,13 +152,13 @@
             "pt": [
               "Arquitetei e desenvolvi microsserviços Python críticos, reduzindo a latência em 70% e aumentando a vazão de processamento de dados.",
               "Projetei e implementei APIs REST de alto desempenho com FastAPI (escalabilidade, tratamento de erros, documentação).",
-              "Estabeleci fluxos avançados de Git num time de 14 engenheiros, garantindo zero conflitos de integração.",
+              "Lidero 2 engenheiros no meu time e defini o fluxo de Git adotado pelos 14 engenheiros da empresa, com zero conflitos de integração.",
               "Atuei com times multidisciplinares para alinhar o backend às demandas de negócio e de alta vazão."
             ],
             "en": [
               "Architected and developed critical Python microservices, cutting latency by 70% and boosting data processing throughput.",
               "Designed and implemented high-performance REST APIs with FastAPI (scalability, error handling, documentation).",
-              "Established advanced Git workflows in a 14-person engineering team, ensuring zero integration conflicts.",
+              "Lead 2 engineers on my team and defined the Git workflow adopted by all 14 engineers in the company, with zero integration conflicts.",
               "Partnered with cross-functional teams to align backend capabilities with business and high-throughput demands."
             ]
           },
@@ -488,8 +488,8 @@
         "en": "Software Architect — Backend & Distributed Systems"
       },
       "summary": {
-        "pt": "Arquiteto de software e engenheiro backend sênior focado em sistemas distribuídos, Domain-Driven Design e desempenho. Conduziu a arquitetura de microsserviços críticos (latência 70% menor), definiu padrões de engenharia para um time de 14 pessoas e evoluiu plataformas multi-tenant com migrações de dados sem downtime. Atua da modelagem do domínio à infraestrutura de produção.",
-        "en": "Software architect and senior backend engineer focused on distributed systems, Domain-Driven Design and performance. Led the architecture of critical microservices (70% lower latency), set engineering standards for a 14-person team, and evolved multi-tenant platforms through zero-downtime data migrations. Works from domain modeling to production infrastructure."
+        "pt": "Arquiteto de software e engenheiro backend sênior focado em sistemas distribuídos, Domain-Driven Design e desempenho. Conduziu a arquitetura de microsserviços críticos (latência 70% menor), definiu o fluxo de Git adotado pelos 14 engenheiros da empresa e evoluiu plataformas multi-tenant com migrações de dados sem downtime. Atua da modelagem do domínio à infraestrutura de produção.",
+        "en": "Software architect and senior backend engineer focused on distributed systems, Domain-Driven Design and performance. Led the architecture of critical microservices (70% lower latency), defined the Git workflow adopted by all 14 engineers in the company, and evolved multi-tenant platforms through zero-downtime data migrations. Works from domain modeling to production infrastructure."
       },
       "groupOrder": [
         "backend",
