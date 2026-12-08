@@ -96,7 +96,9 @@
       "items": [
         "RAG",
         "LangChain",
-        "Embeddings"
+        "Embeddings",
+        "Claude Code",
+        "AI-Assisted Development"
       ]
     },
     {
@@ -499,8 +501,10 @@
         "DDD",
         "Microservices",
         "Distributed Systems",
+        "Kafka",
         "REST APIs",
-        "Database Migrations"
+        "Database Migrations",
+        "Claude Code"
       ],
       "projects": [
         "payment-events-pipeline",
@@ -531,7 +535,8 @@
         "Embeddings",
         "pgvector",
         "Python",
-        "FastAPI"
+        "FastAPI",
+        "Claude Code"
       ],
       "projects": [
         "document-intelligence-miner",
