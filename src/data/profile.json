@@ -150,15 +150,15 @@
           "end": null,
           "highlights": {
             "pt": [
-              "Arquitetei e desenvolvi microsserviços Python críticos, reduzindo a latência em 70% e aumentando a vazão de processamento de dados.",
+              "Arquitetei e desenvolvi microsserviços Python críticos para processamento de dados.",
               "Projetei e implementei APIs REST de alto desempenho com FastAPI (escalabilidade, tratamento de erros, documentação).",
-              "Lidero 2 engenheiros no meu time e defini o fluxo de Git adotado pelos 14 engenheiros da empresa, com zero conflitos de integração.",
+              "Lidero 2 engenheiros no meu time e defini o fluxo de Git adotado pelos 14 engenheiros da empresa, organizando um histórico com vários times em paralelo.",
               "Atuei com times multidisciplinares para alinhar o backend às demandas de negócio e de alta vazão."
             ],
             "en": [
-              "Architected and developed critical Python microservices, cutting latency by 70% and boosting data processing throughput.",
+              "Architected and developed critical Python microservices for data processing.",
               "Designed and implemented high-performance REST APIs with FastAPI (scalability, error handling, documentation).",
-              "Lead 2 engineers on my team and defined the Git workflow adopted by all 14 engineers in the company, with zero integration conflicts.",
+              "Lead 2 engineers on my team and defined the Git workflow adopted by all 14 engineers in the company, bringing order to a history shared by parallel teams.",
               "Partnered with cross-functional teams to align backend capabilities with business and high-throughput demands."
             ]
           },
@@ -173,12 +173,14 @@
               "highlights": {
                 "pt": [
                   "Construí e mantive serviços multi-tenant em Java/Spring Boot para ambientes corporativos.",
+                  "Refatorei um microsserviço que sobrecarregava o banco e criei índices, resolvendo uma lentidão que impedia usuários de carregar páginas.",
                   "Executei migrações complexas de banco em produção, sem downtime e com compatibilidade retroativa.",
                   "Conduzi otimização de bancos, automação de backups e tuning de performance em ambientes de alta disponibilidade.",
                   "Resolvi incompatibilidades de dados de alto risco durante integrações de sistemas."
                 ],
                 "en": [
                   "Built and maintained multi-tenant Java/Spring Boot services for enterprise environments.",
+                  "Refactored a microservice overloading the database and added indexes, fixing failed page loads.",
                   "Executed complex production database migrations with zero downtime and full backward compatibility.",
                   "Managed database optimization, backup automation and performance tuning for high-availability setups.",
                   "Resolved high-risk data incompatibility issues during system integration."
@@ -469,16 +471,17 @@
       "highlightSkills": [
         "Java",
         "Spring Boot",
-        "Oracle DB",
-        "MySQL",
+        "Kafka",
+        "Microservices",
         "PostgreSQL",
+        "Oracle DB",
         "Database Migrations",
         "Performance Tuning"
       ],
       "projects": [
+        "payment-events-pipeline",
         "microservices-e-commerce-platform",
-        "document-intelligence-miner",
-        "enterprise-oci-backup-automation"
+        "document-intelligence-miner"
       ]
     },
     {
@@ -488,8 +491,8 @@
         "en": "Software Architect — Backend & Distributed Systems"
       },
       "summary": {
-        "pt": "Arquiteto de software e engenheiro backend sênior focado em sistemas distribuídos, Domain-Driven Design e desempenho. Conduziu a arquitetura de microsserviços críticos (latência 70% menor), definiu o fluxo de Git adotado pelos 14 engenheiros da empresa e evoluiu plataformas multi-tenant com migrações de dados sem downtime. Atua da modelagem do domínio à infraestrutura de produção.",
-        "en": "Software architect and senior backend engineer focused on distributed systems, Domain-Driven Design and performance. Led the architecture of critical microservices (70% lower latency), defined the Git workflow adopted by all 14 engineers in the company, and evolved multi-tenant platforms through zero-downtime data migrations. Works from domain modeling to production infrastructure."
+        "pt": "Arquiteto de software e engenheiro backend sênior focado em sistemas distribuídos, Domain-Driven Design e desempenho. Conduziu a arquitetura de microsserviços críticos, definiu o fluxo de Git adotado pelos 14 engenheiros da empresa e evoluiu plataformas multi-tenant com migrações de dados sem downtime. Atua da modelagem do domínio à infraestrutura de produção.",
+        "en": "Software architect and senior backend engineer focused on distributed systems, Domain-Driven Design and performance. Led the architecture of critical microservices, defined the Git workflow adopted by all 14 engineers in the company, and evolved multi-tenant platforms through zero-downtime data migrations. Works from domain modeling to production infrastructure."
       },
       "groupOrder": [
         "backend",
@@ -520,8 +523,8 @@
         "en": "Senior Backend Engineer — AI & RAG Systems"
       },
       "summary": {
-        "pt": "Engenheiro backend sênior que constrói sistemas de IA prontos para produção: pipelines de RAG com PostgreSQL/pgvector, embeddings e LLMs, com autenticação, limites de custo e observabilidade. Base sólida em APIs de alto desempenho com FastAPI, microsserviços Python (latência 70% menor) e engenharia de dados.",
-        "en": "Senior backend engineer building production-minded AI systems: RAG pipelines with PostgreSQL/pgvector, embeddings and LLMs, with authentication, cost limits and observability. Strong foundation in high-performance FastAPI APIs, Python microservices (70% lower latency) and data engineering."
+        "pt": "Engenheiro backend sênior que constrói sistemas de IA prontos para produção: pipelines de RAG com PostgreSQL/pgvector, embeddings e LLMs, com autenticação, limites de custo e observabilidade. Base sólida em APIs de alto desempenho com FastAPI, microsserviços Python e engenharia de dados.",
+        "en": "Senior backend engineer building production-minded AI systems: RAG pipelines with PostgreSQL/pgvector, embeddings and LLMs, with authentication, cost limits and observability. Strong foundation in high-performance FastAPI APIs, Python microservices and data engineering."
       },
       "groupOrder": [
         "ai",
